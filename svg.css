@@ -1,0 +1,39 @@
+.custom-shape-divider-bottom-1755061775 {
+    position: absolute;
+    bottom: 10rem;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom-1755061775 svg {
+    position: relative;
+    display: block;
+    width: calc(268% + 1.3px);
+    height: 192px;
+}
+
+.custom-shape-divider-bottom-1755061775 .shape-fill {
+    fill: #FCF8FF;
+}
+
+.custom-shape-divider-bottom {
+    position: absolute;
+    top: 147rem;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom svg {
+    position: relative;
+    display: block;
+    width: calc(268% + 1.3px);
+    height: 192px;
+}
+
+.custom-shape-divider-bottom .shape-fill {
+    fill: #fff;
+}

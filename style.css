@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: Manrope, Fraunces, sans-serif;
+}
+
+/* ***************************** */
+/* CONTAINER - HEADER*/
+/* ***************************** */
+
+.container {
+    height: 80rem;
+    width: 100%;
+    background-color: #24053e;
+}
+
+.container::before {
+    content: "";
+    width: 100%;
+    height: 10rem;
+
+    position: absolute;
+    top: 83rem;
+    background-color: #FCF8FF;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 6.5rem 20rem;
+    margin-bottom: 6.5rem;
+    overflow-x: hidden;
+}
+
+.apply {
+    font-style: Manrope;
+    text-decoration: none;
+    font-size: 2rem;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: -0.018rem;
+    line-height: 1.6;
+    border-bottom: 3px solid #44FFA1;
+}
+
+.apply:hover {
+    cursor: pointer;
+    color: #44FFA1;
+}
+
+h1 {
+    text-align: center;
+    font-family: Fraunces;
+    color: #fff;
+    font-size: 8rem;
+    font-weight: 600;
+    width: 65rem;
+}
+h1 span {
+     border-bottom: 3px solid #44FFA1;
+}
+
+.content {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+
+.learn {
+    border: none;
+    color: #24053e;
+    background-color: #44FFA1;
+    width: 16.3rem;
+    height: 6.3rem;
+    align-content: center;
+    font-family: Manrope;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 4.2rem;
+}
+
+.learn:hover {
+    color: #44FFA1;
+    cursor: pointer;
+    border: 2px solid #44FFA1;
+    background-color: #24053e;
+}
+
+.mobile-img {
+    position: absolute;
+    width: 40%;
+    height: 40%;
+    margin-top: 6rem;
+    left: 33%;
+}
+
+.pattern--1 {
+    width: 20%;
+    position: absolute;
+    top: 15rem;
+    left: -12rem;
+}
+
+.pattern--2 {
+    width: 10%;
+    position: absolute;
+    top: 36rem;
+    right: -2rem;
+}
+
+/* ********************************* */
+/* MAIN-CONTENT */
+/* ********************************* */
+
+main {
+    margin-top: 9.6rem;
+    width: 100%;
+    height: 75rem; 
+    padding: 12rem 20rem;
+    background-color: #FCF8FF;
+}
+
+.box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 16rem;
+}
+
+.circle1 {
+    width: 5.6rem;
+    height: 5.6rem;
+    border-radius: 50%;
+    border: 1px solid #584D62;
+    align-content: center;
+    text-align: center;
+    margin: auto;
+}
+
+.circle1 a {
+    font-size: 2.4rem;
+    font-weight: 700;
+    font-family: Fraunces; 
+}
+
+h3,
+.circle a {
+    color: #24053e;
+}
+
+h3 {
+    margin-top: 8rem;
+    font-family: Fraunces;
+    font-size: 3.2rem;
+    font-weight: 700;
+    text-align: center;
+}
+ 
+.info {
+    color: #584D62;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-top: 3rem;
+    line-height: 3.4rem;
+}
+
+/* ******************************* */
+/* FOUNDER-SECTION */
+/* ******************************* */
+
+.founder-info {
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding: 10rem 20rem;
+}
+
+.founder-pic {
+    width: 35vw;
+}
+
+.founder-content {
+    width: 82rem;
+    height: 50rem;
+    background-color: #24053e;
+    margin-left: -12rem;
+    margin-top: 30rem;
+    padding: 7rem;
+}
+
+h2 {
+    color: #fff;
+    font-family: Fraunces;
+    font-size: 6rem;
+    font-weight: 600;
+    margin-bottom: 4rem;
+}
+
+.content-2 p {
+    font-family: Manrope;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 2.4;
+    color: #fff;
+    margin-bottom: 5rem;
+}
+
+
+.content-2 a {
+    text-decoration: none;
+    color: #24053e;
+    font-family: Manrope;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.018rem;
+}
+
+.content-2 a:hover {
+    color: #44FFA1;
+    cursor: pointer;
+    border: 2px solid #44FFA1;
+    background-color: #24053e;
+}
+
+.pattern--3 {
+   margin-left: 45rem ;
+   margin-top: -10rem;
+}
+
+.btn {
+    display:block;
+    background-color: #44FFA1;
+    width: 30%;
+    height: 6rem;
+    text-align: center;
+    align-content: center;
+    margin-top: 2rem;
+}
+
+/* ***************************** */
+/* FOOTER-SECTION */
+/* **************************** */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+.footer {
+    margin: 10rem 0;
+}
+
+.footer
+.logo2 {
+    margin-bottom: 6rem;
+}
+
+.icons {
+    display: flex;
+    gap: 4rem; 
+}
+
+.icon:hover {
+    cursor: pointer;
+    background-color: #24053e;
+}
+
+
+
+
+
+
